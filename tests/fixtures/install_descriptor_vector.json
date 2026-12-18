@@ -1,0 +1,9 @@
+{
+  "_comment": "Shared by the native-mirror-installer kit and every server that signs install descriptors (CONTRACT.md section 3). The private seed is a public test value: never trust kid 'test' anywhere real.",
+  "seed_hex": "3148337eab4451f34ae90f77841b32194973463261bcb8867a1ae4833b765d66",
+  "kid": "test",
+  "public_base64": "7T+z9T2cEHA+c0Yicw66HdtzDs63UJSr+ESbr+ocR2s=",
+  "ticket": "dGVzdC10aWNrZXQtbm90LXJlYWwtMDAwMDAwMDAwMDAwMA",
+  "descriptor": "native-mirror-install-v1\neab544dec05b15a4\n1893456000\n4f1c2b9e-0000-4000-8000-000000000001\nDarius\nXerxes Studio\nwindows\nx86_64\n1.0.3\ndepot\n-\n-\ngame.exe\n2\nbin/data.pak\t11\t0b9df3db5fea7d859c800a35d12ff87d3d34ad006d5d0d082de0ba97ac997d79\ngame.exe\t5\t024ef3a2884370e2fcf3401e5db04a7d9c59bdb25133ee7d2c483212c214147b\n",
+  "signature_base64": "786MlstWV6e8QXA473DnV76QKnbU1QFzAi8+fNTqQ1EfGNIt7aRhRmf8zVv7vqT8TkpXk49liKILxBqA8TeADQ=="
+}

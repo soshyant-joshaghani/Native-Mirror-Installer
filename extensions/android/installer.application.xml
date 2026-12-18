@@ -1,0 +1,5 @@
+        <!-- installer kit: where PackageInstaller reports an install's or an uninstall's outcome. Not exported:
+             only the installer's own PendingIntent reaches it. -->
+        <receiver
+            android:name="app.nativemirror.installer.InstallReceiver"
+            android:exported="false" />

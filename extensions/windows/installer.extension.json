@@ -1,0 +1,9 @@
+{
+  "_comment": "The installer kit's Windows part. ctrl compiles it in only for a store entry with \"extensions\": true. Do not edit in a copy: the installer kit's update overwrites it.",
+  "name": "installer",
+  "version": "0.1.0",
+  "config": "installer",
+  "sources": ["installer/*.cpp"],
+  "register": "NativeMirrorInstallerRegister",
+  "libs": ["winhttp.lib", "bcrypt.lib", "comctl32.lib", "shell32.lib"]
+}

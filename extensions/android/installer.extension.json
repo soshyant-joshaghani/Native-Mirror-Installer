@@ -1,0 +1,14 @@
+{
+  "_comment": "The installer kit's Android part. ctrl compiles it in only for a store entry with \"extensions\": true. Do not edit in a copy: the installer kit's update overwrites it.",
+  "name": "installer",
+  "version": "0.1.0",
+  "config": "installer",
+  "class": "app.nativemirror.installer.Installer",
+  "java": "java",
+  "permissions": [
+    "android.permission.REQUEST_INSTALL_PACKAGES",
+    "android.permission.REQUEST_DELETE_PACKAGES"
+  ],
+  "manifest": "installer.manifest.xml",
+  "application": "installer.application.xml"
+}

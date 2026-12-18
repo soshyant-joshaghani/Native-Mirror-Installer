@@ -1,0 +1,9 @@
+    <!-- installer kit: Android 11+ hides other apps from this one, the ones it installed too. Seeing the apps a
+         user can launch is enough to tell whether an installed game is still there and to open it; it is not
+         QUERY_ALL_PACKAGES, which stores restrict. -->
+    <queries>
+        <intent>
+            <action android:name="android.intent.action.MAIN" />
+            <category android:name="android.intent.category.LAUNCHER" />
+        </intent>
+    </queries>
